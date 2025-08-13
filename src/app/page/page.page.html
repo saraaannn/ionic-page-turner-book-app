@@ -1,0 +1,25 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title class="page-title">Page {{ pageId }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ng-container *ngIf="pageData.id !== 0; else notFound">
+    <h2 class="chapter-title" *ngIf="pageData.chapter">{{ pageData.chapter }}</h2>
+    <p class="page-content">{{ pageData.content }}</p>
+    <img class="page-image" *ngIf="pageData.image" [src]="pageData.image" alt="Page image" />
+
+    <div class="nav-buttons">
+      <ion-button *ngIf="prevPageId" [routerLink]="['/page', prevPageId]">Previous</ion-button>
+      <ion-button routerLink="/toc">TOC</ion-button>
+      <ion-button *ngIf="nextPageId" [routerLink]="['/page', nextPageId]">Next</ion-button>
+    </div>
+  </ng-container>
+
+  <ng-template #notFound>
+    <h2 class="not-found-title">Page Not Found</h2>
+    <p class="not-found-message">This page does not exist.</p>
+    <ion-button routerLink="/toc">Back to TOC</ion-button>
+  </ng-template>
+</ion-content>

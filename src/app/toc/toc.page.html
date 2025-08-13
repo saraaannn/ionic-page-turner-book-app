@@ -1,0 +1,22 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Table of Contents</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Table of Contents</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <ion-list>
+    <ion-item *ngFor="let page of bookPages" [routerLink]="['/page', page.id]">
+      <ion-label>
+        <h2>Page {{ page.id }}</h2>
+        <p *ngIf="page.chapter">{{ page.chapter }}</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>

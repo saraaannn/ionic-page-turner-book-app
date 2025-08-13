@@ -1,0 +1,65 @@
+.page-title {
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+ion-content {
+  --background: #fdfaf6;
+}
+
+ion-button:hover {
+  filter: brightness(1.1);
+  transform: scale(1.02);
+  transition: all 0.2s ease;
+}
+
+.chapter-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  color: #3a3a3a;
+}
+
+.page-content {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 1rem;
+}
+
+.page-image {
+  display: block;
+  max-width: 100%;
+  margin: 1rem auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+ion-button {
+  --background: #3880ff;
+  --color: #fff;
+  font-weight: 500;
+}
+
+.not-found-title {
+  text-align: center;
+  color: #b00020;
+  font-size: 1.3rem;
+  margin-top: 2rem;
+}
+
+.not-found-message {
+  text-align: center;
+  font-style: italic;
+  color: #666;
+  margin-bottom: 2rem;
+}

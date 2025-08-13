@@ -1,0 +1,24 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title class="cover-title">Welcome</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large" class="cover-title-large">Welcome</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <div class="cover-container">
+    <img src="assets/cover-image.jpg" alt="Book cover" class="cover-image" />
+
+    <h1 class="cover-heading">The Great Page Turner</h1>
+    <p class="cover-subheading">A journey through chapters, one swipe at a time.</p>
+
+    <ion-button expand="block" routerLink="/toc" class="start-button">
+      Start Reading
+    </ion-button>
+  </div>
+</ion-content>
